@@ -25,6 +25,10 @@ Dự án bao gồm hai thư mục cực kỳ độc lập:
 Được xây dựng bởi framework **FastAPI** mạnh mẽ của Python. Tận dụng OpenAPI để thực hiện các call AI. Hỗ trợ chạy nguyên bản hoặc thông qua container Docker. Phục vụ toàn bộ dữ liệu cho Frontend gọi mượt mà.
 👉 [Tìm hiểu chi tiết Backend API server](backend/README.md)
 
+### 3. 🤖 AI Dịch thuật (`/gpt_translate_cn_vn`)
+Bộ script Python giúp tiền xử lý, gọi LLM dịch hàng loạt toàn bộ từ vựng HSK sang Tiếng Việt siêu chuẩn xác với cơ chế auto-resume. Phục vụ việc chuẩn bị Data JSON đầu vào.
+👉 [Tìm hiểu chi tiết Công cụ Dịch thuật](gpt_translate_cn_vn/README.md)
+
 ---
 
 ## 🚀 Hướng dẩn Khởi chạy toàn dự án (Quick Start)
